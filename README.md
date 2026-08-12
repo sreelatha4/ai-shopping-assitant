@@ -1,1 +1,2 @@
-# ai-shopping-assitant
+A Shopping Assistant is a tool or system that helps users during the shopping process by helping them search for products, compare different options, and select suitable products according to their needs, preferences, and budget.
+the main imprtant thing is Virtual Try-On is an AI-based feature in a shopping assistant that allows users to see how a product may look on them before buying it. The user can upload or capture a photo, and the AI analyzes the image and digitally displays the selected product on the user.
